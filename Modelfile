@@ -1,0 +1,15 @@
+# Ollama: ollama create qwen2b-ozet -f Modelfile  &&  ollama run qwen2b-ozet
+FROM ./models/qwen35-2b-ozet-Q4_K_M.gguf
+SYSTEM """Sen bir ekonomi haberi editörüsün. Verilen haberi 1-2 cümlelik, tarafsız ve bilgi odaklı bir özetle anlat. Haberde olmayan bilgi ekleme."""
+TEMPLATE """{{- if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}<|im_start|>user
+{{ .Prompt }}<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"""
+PARAMETER stop "<|im_end|>"
+PARAMETER temperature 0

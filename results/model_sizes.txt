@@ -1,0 +1,5 @@
+-rw-r--r--  1 emircan  staff   5,3G 15 Ara 16:53 models/Qwen3.5-9B-Q4_K_M.gguf
+-rw-r--r--  1 emircan  staff   3,6G 18 Ara 00:21 models/qwen35-2b-bf16.gguf
+-rw-r--r--  1 emircan  staff   961M 18 Ara 00:56 models/qwen35-2b-Q2_K.gguf
+-rw-r--r--  1 emircan  staff   1,2G 18 Ara 00:56 models/qwen35-2b-Q4_K_M.gguf
+-rw-r--r--@ 1 emircan  staff   1,9G 18 Ara 00:56 models/qwen35-2b-Q8_0.gguf

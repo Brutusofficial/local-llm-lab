@@ -1,0 +1,16 @@
+# Large files: models, weights, external repos, downloaded data
+models/
+*.gguf
+*.safetensors
+llama.cpp/
+wikitext-2-raw/
+data/
+
+# Per-article outputs contain news text from a research-only dataset
+results/finetune/*.jsonl
+
+# System / Python
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

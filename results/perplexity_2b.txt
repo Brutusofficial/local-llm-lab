@@ -1,0 +1,4 @@
+bf16: 0.46.194.035 I Final estimate: PPL = 12.4067 +/- 0.21727
+Q8_0: 0.24.341.041 I Final estimate: PPL = 12.4160 +/- 0.21754
+Q4_K_M: 0.25.056.121 I Final estimate: PPL = 12.8879 +/- 0.22727
+Q2_K: 0.24.508.683 I Final estimate: PPL = 72.6482 +/- 1.62721
